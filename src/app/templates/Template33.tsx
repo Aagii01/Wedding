@@ -1000,7 +1000,7 @@ function T33Schedule({ event, tone }: SecProps) {
   const spine = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
   return (
     <Section tone={tone}>
-      <FadeUp><Heading kicker="Үдэшлэг">{title}</Heading></FadeUp>
+      <FadeUp><Heading kicker={cfg(event.config, "schedule.kicker", "Үдэшлэг")}>{title}</Heading></FadeUp>
       <div ref={ref} style={{ position: "relative", paddingLeft: 56 }}>
         <div aria-hidden="true" style={{ position: "absolute", left: 20, top: 20, bottom: 20, width: 1, background: t.cardLine }} />
         <motion.div aria-hidden="true" style={{ position: "absolute", left: 20, top: 20, width: 1, height: spine, maxHeight: "calc(100% - 40px)", background: t.gold, boxShadow: `0 0 8px ${t.gold}` }} />
@@ -1183,7 +1183,7 @@ function T33Wishes({ event, tone }: SecProps) {
       <FadeUp>
         <div style={{ background: t.card, border: `1px solid ${t.cardLine}`, borderRadius: 24, padding: 22, boxShadow: SHADOW_CARD, display: "flex", flexDirection: "column", gap: 16 }}>
           <Field id="t33-wish-name" label="Нэр" value={name} onChange={setName} placeholder="Таны нэр / байгууллага" />
-          <Field id="t33-wish-msg" label="Мэндчилгээ" textarea value={message} onChange={setMessage} placeholder="Ойн баярын мэнд хүргэе…" />
+          <Field id="t33-wish-msg" label="Мэндчилгээ" textarea value={message} onChange={setMessage} placeholder={cfg(event.config, "wishes.placeholder", "Ойн баярын мэнд хүргэе…")} />
           <Btn variant="gold" onClick={submit} disabled={sending || !name.trim() || !message.trim()}
             icon={<SendIcon size={20} color={t.onGold} />} style={{ width: "100%" }}>
             {sending ? "Илгээж байна…" : "Илгээх"}

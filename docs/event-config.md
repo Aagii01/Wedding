@@ -579,6 +579,8 @@ Section: intro → hero (лого, ойн тоо, клубын нэр, огно�
 | `history.items` | `[{year, text}]` | demo-д 4 жишээ, бусдад [] | Он цагийн хэлхээ. stats, history хоёулаа хоосон → хэсэг нуугдана |
 | `gallery.title` | string | "Дурсамжийн мөчүүд" | `gallery_photos` хоосон бол нуугдана |
 | `schedule.title` | string | "Хөтөлбөр" | Үндсэн: хүлээн авалт → нээлт → хүндэтгэл → гала зоог → хөгжим |
+| `schedule.kicker` | string | "Үдэшлэг" | Гарчгийн дээрх жижиг шошго (өдрийн арга хэмжээнд огноо гэх мэт) |
+| `wishes.placeholder` | string | "Ойн баярын мэнд хүргэе…" | Мэндчилгээний талбарын жишээ бичвэр |
 | `dress.code` | string | — (demo: "Black Tie") | **Өгвөл "Хувцаслалт" хэсэг гарна** |
 | `dress.note` / `dress.colors` / `dress.title` | string / string[] / string | — / [] / "Хувцаслалт" | Тайлбар; өнгөний дугуй swatch (hex) |
 | `timer.title` | string | "Баяр эхлэхэд" | |

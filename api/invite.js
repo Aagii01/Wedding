@@ -98,6 +98,7 @@ const KIND = {
   corporate: "Албан ёсны урилга",
   apartment: "Шинэ байрны цайллагын урилга",
   anniversary: "Ойн баярын урилга",
+  opening: "Нээлтийн урилга",
   newyear: "Шинэ жилийн баярын урилга",
   openday: "Нээлттэй өдөрлөгийн урилга",
   nair: "Хүндэтгэлийн арга хэмжээний урилга",
@@ -110,6 +111,7 @@ function isNonWedding(event) {
   return isCorporate(event)
     || event.type === "apartment"
     || event.type === "anniversary"
+    || event.type === "opening"
     || event.type === "newyear"
     || event.type === "award"
     || event.type === "openday"
@@ -195,7 +197,7 @@ function buildTags(rawEvent, url, origin) {
   const hideNames = event.type === "apartment";
   // Клубын ойн баяр (Template33): title = клубын нэр → "Алтан Гадас клуб — Ойн баярын урилга"
   // Шинэ жилийн баяр (type='newyear', T33): мөн title = байгууллагын нэр.
-  const byTitle = event.type === "anniversary" || event.type === "newyear";
+  const byTitle = event.type === "anniversary" || event.type === "newyear" || event.type === "opening";
 
   const title = corporate
     ? (org ? `${org} — ${kind}` : event.title || kind)
