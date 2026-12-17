@@ -47,7 +47,7 @@ const fs = (n: number) => `calc(${n}px * var(--k))`;
 const SHADOW_CARD = "0 8px 24px rgba(40,25,10,.10)";
 
 // Анхдагч intro — Template13-ын дугтуй нээх видео (config.intro.video-оор солигдоно)
-const T27_INTRO_VIDEO = "https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4";
+const T27_INTRO_VIDEO = "/intro/envelope13.mp4";
 
 const THEMES: Record<Theme["key"], Theme> = {
   wine: {

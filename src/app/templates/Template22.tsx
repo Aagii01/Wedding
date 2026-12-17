@@ -225,7 +225,7 @@ function FadeUp({ children, delay = 0, style = {} }: {
 
 // ─── Дугтуй нээгдэх видео intro ──────────────────────────────────────────────
 const T22_INTRO_VIDEO_URL =
-  "https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4";
+  "/intro/envelope13.mp4";
 
 // Hero-гийн бичвэрүүд видео дуусаж бүдгэрэх үед сая гарч ирнэ
 const INTRO_DELAY = 3.9;

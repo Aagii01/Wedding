@@ -188,13 +188,13 @@ function Paper({ children, style = {} }: { children: React.ReactNode; style?: Re
 
 // ─── Video intro ──────────────────────────────────────────────────────────────
 // Template11-тэй адил эхэнд тоглодог видео. Дуусахад ар талын дуу эхэлнэ.
-// config: intro.video — өөр видео тавих (Template13-ынх: https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4)
+// config: intro.video — өөр видео тавих (Template13-ынх: /intro/envelope13.mp4)
 // config: sections.intro = false — видеог огт гаргахгүй.
 const T14_INTRO_VIDEO_URL =
   "/intro/envelope11.mp4";
 // config: intro.video — slug бүрийн intro видео (config байхгүй үед fallback)
 const INTRO_VIDEO: Record<string, string> = {
-  "khosbayar-tserenchimed": "https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4", // T13-ын дугтуй
+  "khosbayar-tserenchimed": "/intro/envelope13.mp4", // T13-ын дугтуй
 };
 
 function T14VideoIntro({ audioRef, src }: { audioRef: React.RefObject<HTMLAudioElement | null>; src?: string }) {

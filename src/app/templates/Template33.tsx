@@ -47,7 +47,7 @@ const bodyB   = { fontFamily: "'PT Sans', 'Segoe UI', sans-serif", fontWeight: 7
 const SHADOW_CARD = "0 14px 36px rgba(0,0,0,.35)";
 
 // Анхдагч intro — Template13-ын дугтуй нээх видео (T27-той ижил; config.intro.video-оор солигдоно)
-const T33_INTRO_VIDEO = "https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4";
+const T33_INTRO_VIDEO = "/intro/envelope13.mp4";
 
 const THEMES: Record<Theme["key"], Theme> = {
   onyx: {

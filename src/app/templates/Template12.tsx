@@ -180,7 +180,7 @@ function Eyebrow({ children, className = "" }: { children: React.ReactNode; clas
 
 // ─── Video intro overlay ─────────────────────────────────────────────────────
 const T12_INTRO_VIDEO_URL =
-  "https://nautical-template.thedigitalyes.com/assets/intro-video-DHxaiZtX.mp4";
+  "/intro/envelope12.mp4";
 
 function T12VideoIntro({ audioRef }: {
   audioRef: React.RefObject<HTMLAudioElement | null>;

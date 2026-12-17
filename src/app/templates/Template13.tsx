@@ -129,7 +129,7 @@ function WaxSeal({ i1 = "V", i2 = "P" }: { i1?: string; i2?: string }) {
 
 // ─── Video intro overlay ───────────────────────────────────────────────────────
 const T13_INTRO_VIDEO_URL =
-  "https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4";
+  "/intro/envelope13.mp4";
 
 function VideoIntro({ audioRef }: {
   audioRef: React.RefObject<HTMLAudioElement | null>;
