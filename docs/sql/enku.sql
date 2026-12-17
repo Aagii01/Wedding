@@ -20,7 +20,8 @@ update events set
       "desc": "Худалдан авалт бүрт бэлэг · ENKU-гийн хуудсыг дагаж, зургаа нийтэлбэл мөнгөн эдлэл бэлэгтэй" }
   ]'::jsonb,
   config = '{
-    "club":   { "initials": "E" },
+    "club":   { "initials": "E", "logo": "/logos/enku.svg" },
+    "intro":  { "video": "/intro/enku-seal.mp4" },
     "gallery": { "title": "New collection" },
     "hero":   { "eyebrow": "Grand Opening · Нээлтийн урилга",
                 "tagline": "Монгол өв соёл · Үе дамжих үнэ цэн",
