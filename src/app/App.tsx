@@ -18,7 +18,7 @@ import { Toaster } from "./components/ui/sonner";
 // config: intro.video — өөр видео тавих (Template13-ийнх нь доор бичсэн).
 // config: sections.intro = false — видеог огт гаргахгүй.
 const INTRO_VIDEO_URL =
-  "https://tdy-excellence-template.thedigitalyes.com/assets/intro-video-new-CeLMqoNn.mp4";
+  "/intro/envelope11.mp4";
 
 // Бусад загварын intro видео — config.intro.video-д шууд бичиж болно:
 //   Template13: https://premiumelegante.thedigitalyes.com/assets/intro-video-new-XmwQeafK.mp4
